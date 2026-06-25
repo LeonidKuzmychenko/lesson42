@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: lesson42
+  datasource:
+    password: postgres
+    url: jdbc:postgresql://localhost:5432/demo4
+    username: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          batch_size: 20
+    show-sql: true
+server:
+  port: 8181
+
